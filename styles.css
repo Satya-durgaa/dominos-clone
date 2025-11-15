@@ -1,0 +1,120 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 1px solid #ddd;
+}
+
+nav > h1 {
+    color: #0078d4;
+}
+
+nav > div {
+    display: flex;
+    gap: 30px;
+}
+
+nav > div > p {
+    cursor: pointer;
+}
+
+nav > button {
+    background-color: #e4002b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* MAIN */
+main {
+    padding: 20px 5%;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+    display: flex;
+    justify-content: space-between;
+    width: 60%;
+    margin: 20px 0;
+    height: 8px;
+}
+
+.progress-bar-container > div {
+    background-color: #e4002b;
+    width: 23%;
+    border-radius: 4px;
+}
+
+/* TOP CARDS */
+.top-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.top-cards-grid > div {
+    background-color: #e4002b;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.top-cards-grid > div > img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 15px;
+}
+
+/* MID CARDS */
+.mid-section {
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+    padding-top: 30px;
+}
+
+.mid-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.mid-cards-grid > div {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #eee;
+}
+
+.mid-cards-grid > div > img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.bottom-section-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 5%;
+    background-color: #f7f7f7;
+    gap: 50px;
+}
+
+.phone-images img {
+    height: 300px;
+}
+
+.app-downloads img {
+    height: 50px;
+    margin-right: 15px;
+}
